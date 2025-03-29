@@ -12,4 +12,4 @@
 
     テキストオブジェクトやスクリプト制御のテキスト入力ボックスの動作を調整できます．
 
-    \[詳細文書準備中...\]
+    [詳細](https://github.com/sigma-axis/aviutl_reactive_dlg/wiki/テキスト入力ボックス関連の機能.md)
