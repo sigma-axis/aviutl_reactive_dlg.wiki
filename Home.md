@@ -20,4 +20,4 @@
 
 設定ファイルをテキストエディタで編集して設定変更します．
 
-[\[詳細はこちら\]](https://github.com/sigma-axis/aviutl_reactive_dlg/wiki/about_inifile/設定ファイルについて)
+[\[詳細はこちら\]](https://github.com/sigma-axis/aviutl_reactive_dlg/wiki/設定ファイルについて)
