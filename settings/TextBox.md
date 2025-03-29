@@ -1,6 +1,6 @@
 テキスト入力ボックス関連の項目は **`[TextBox]`** セクション以下で設定します．以下の項目があります．
 
-[\[機能紹介はこちら\]](テキスト入力ボックス関連の機能) [\[他の設定項目はこちら\]](設定ファイルについて)
+[[機能紹介はこちら]](テキスト入力ボックス関連の機能) [[他の設定項目はこちら]](設定ファイルについて)
 
 # `focus_forward.vkey`, `focus_forward.mkeys`, `focus_backward.vkey`, `focus_backward.mkeys`
 
@@ -9,7 +9,7 @@
 - `focus_forward.vkey`, `focus_forward.mkeys` で「順方向」のフォーカス移動のショートカットキーを設定します．
 - `focus_backward.vkey`, `focus_backward.mkeys` で「逆方向」のフォーカス移動のショートカットキーを設定します．
 
-## `focus_forward.vkey`, `focus_backward.vkey`
+##  `focus_forward.vkey`, `focus_backward.vkey`
 
 ショートカットキーの「仮想キーコード」を指定します．\[[一覧はこちら](https://learn.microsoft.com/ja-jp/windows/win32/inputdev/virtual-key-codes)\]
 
@@ -17,11 +17,11 @@
 
 `0` を指定すると機能が無効化されます．
 
-## `focus_forward.mkeys`, `focus_backward.mkeys`
+##  `focus_forward.mkeys`, `focus_backward.mkeys`
 
-修飾キー `ctrl`, `shift`, `alt` の 3 つを組み合わせて指定します．[\[詳細\]](修飾キーの指定について)
+修飾キー `ctrl`, `shift`, `alt` の 3 つを組み合わせて指定します．[[詳細]](修飾キーの指定について)
 
-## 初期設定
+##  初期設定
 
 「順方向」は修飾キーなしの `TAB` キー，「逆方向」は `Shift + TAB`.
 
@@ -38,7 +38,7 @@ backward.mkeys=shift
 
 `0` で無効，`1` で有効です．
 
-## 初期設定
+##  初期設定
 
 有効．
 
@@ -55,7 +55,7 @@ batch=1
 - 最大値は `256` です．
 - Windows のデフォルト値は `32` です．
 
-## 初期設定
+##  初期設定
 
 テキストオブジェクト・スクリプト入力ボックス両方とも機能無効．
 
@@ -77,7 +77,7 @@ tabstops_script=-1
 - 設定ファイルは UTF-8 形式で保存しないと文字化けする可能性があります．
 - 文字数は UTF-8 で 256 バイトまでです．
 
-## 初期設定
+##  初期設定
 
 テキストオブジェクト・スクリプト入力ボックス両方とも機能無効．
 
