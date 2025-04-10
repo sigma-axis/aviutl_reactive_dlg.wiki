@@ -1,6 +1,6 @@
 テキスト入力ボックス関連の項目は **`[TextBox]`** セクション以下で設定します．以下の項目があります．
 
-[[機能紹介はこちら]](テキスト入力ボックス関連の機能) [[他の設定項目はこちら]](設定ファイルについて)
+[[機能紹介はこちら](テキスト入力ボックス関連の機能)] [[他の設定項目はこちら](設定ファイルについて)]
 
 # `focus_forward.vkey`, `focus_forward.mkeys`, `focus_backward.vkey`, `focus_backward.mkeys`
 
@@ -11,7 +11,7 @@
 
 ##  `focus_forward.vkey`, `focus_backward.vkey`
 
-ショートカットキーの「仮想キーコード」を指定します．\[[一覧はこちら](https://learn.microsoft.com/ja-jp/windows/win32/inputdev/virtual-key-codes)\]
+ショートカットキーの「仮想キーコード」を指定します．[[一覧はこちら](https://learn.microsoft.com/ja-jp/windows/win32/inputdev/virtual-key-codes)]
 
 - 例えば `TAB` キーを指定したい場合，「値」に記載されているのが `0x09` なので `.vkey=0x09` のように指定します．
 
@@ -19,7 +19,7 @@
 
 ##  `focus_forward.mkeys`, `focus_backward.mkeys`
 
-修飾キー `ctrl`, `shift`, `alt` の 3 つを組み合わせて指定します．[[詳細]](修飾キーの指定について)
+修飾キー `ctrl`, `shift`, `alt` の 3 つを組み合わせて指定します．[[詳細](修飾キーの指定について)]
 
 ##  初期設定
 
@@ -54,7 +54,7 @@ batch=1
 - `-1` を指定するとデフォルト値のままです（このプラグインによる介入もしません）．
 - Windows のデフォルト値は `32` です．
 
-最大値は `256` です．
+最小値は `-1`, 最大値は `256` です．
 
 ##  初期設定
 
@@ -67,7 +67,7 @@ tabstops_script=-1
 
 # `replace_tab_text`, `replace_tab_script`
 
-[`TAB` 文字入力で指定の文字列を入力する機能](#テキスト入力ボックスでの-tab-文字入力を別の文字列に置き換える機能)の設定ができます．
+[`TAB` 文字入力で指定の文字列を入力する機能](テキスト入力ボックス関連の機能#テキスト入力ボックスでの-tab-文字入力を別の文字列に置き換える機能)の設定ができます．
 
 - 置き換えたい文字列を指定します．
 
