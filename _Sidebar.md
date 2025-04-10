@@ -19,6 +19,7 @@
     1.  [[Track.Mouse]](Track.Mouse)
     1.  [[Track.Button]](Track.Button)
 1.  [[Dropdown.Keyboard]](Dropdown.Keyboard)
+1.  [[Filters.ScriptName]](Filters)
 1.  [[Easings]](Easings#easings)
     1.  [[Easings.Tooltip]](Easings#easingstooltip)
     1.  [[Easings.Tooltip.Graph]](Easings#easingstooltipgraph)
