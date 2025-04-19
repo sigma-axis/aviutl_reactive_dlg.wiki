@@ -94,7 +94,7 @@ clipboard_value_sep=""
   - `values.arrow_up` と `values.arrow_down` は `values.arrow_flat` と同じもの．
   - `values.ellipsis` 全角3点リーダー `"…"` (U+2026).
 
-  |表示例|![初期設定の表示例](https://github.com/user-attachments/assets/52060771-ab77-4c4e-aec9-74b78c8593f5)|![斜め矢印ありの例](https://github.com/user-attachments/assets/16db57ef-9658-4df6-9fdc-a921146b3e48)|
+  |表示例|![初期設定の表示例](https://github.com/user-attachments/assets/8b6709c9-52a8-43f7-bcd4-b2a2d214f989)|![変更した場合の表示例](https://github.com/user-attachments/assets/78e84a36-11d2-4e29-a30a-b8bed3c32581)|
   |:---:|:---:|:---:|
   |`values.arrow_flat`|`""`|`"→"`|
   |`values.arrow_up`|`""`|`"↗"`|
